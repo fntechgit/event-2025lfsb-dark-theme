@@ -24,7 +24,7 @@ const pRevealAnimation = {
   transition: "opacity .15s cubic-bezier(0.215, 0.61, 0.355, 1)"
 };
 
-const AttendCarousel = ({
+const CardsCarousel = ({
   data
 }) => {
   const theme = useTheme();
@@ -193,4 +193,4 @@ const AttendCarousel = ({
 
 export { Navigation };
 
-export default AttendCarousel;
+export default CardsCarousel;
