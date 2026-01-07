@@ -1,0 +1,79 @@
+{
+  "hero": {
+    "title": "Plan Your\nVisit",
+    "lead": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "backgroundImage": {
+      "src": "header.png"
+    }
+  },
+  "exploreSection": {
+    "title": "Explore\nThe Area",
+    "image": {
+      "src": "explore.png",
+      "alt": "Explore the area"
+    },
+    "content": "Local Attractions\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+  },
+  "venue": {
+    "title": "Event\nVenue",
+    "image": {
+      "src": "venue.png",
+      "alt": "Event Venue"
+    },
+    "content": "#### Location Details\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "address": "Venue Address, City, State ZIP"
+  },
+  "accommodations": {
+    "title": "Where To Stay",
+    "content": "Looking for the perfect place to stay during your visit? Look no further than our carefully selected hotels, each offering unique amenities and experiences to suit your every need.\n",
+    "hotels": [
+      {
+        "name": "Location Name",
+        "address": "Hotel Address, City, State ZIP",
+        "book": {
+          "text": "Click here to book",
+          "link": "#"
+        },
+        "info": "Booking details and rate information"
+      },
+      {
+        "name": "Location Name",
+        "address": "Hotel Address, City, State ZIP",
+        "book": {
+          "text": "Click here to book",
+          "link": "#"
+        },
+        "info": "Booking details and rate information"
+      }
+    ]
+  },
+  "nearbyAirports": {
+    "title": "Nearby Airports",
+    "airports": [
+      {
+        "name": "Airport Name\n(ABC)",
+        "image": {
+          "src": "airport1.png",
+          "alt": "Airport 1"
+        },
+        "distance": "XX Miles | XX KM from venue"
+      },
+      {
+        "name": "Airport Name\n(DEF)",
+        "image": {
+          "src": "airport2.png",
+          "alt": "Airport 2"
+        },
+        "distance": "XX Miles | XX KM from venue"
+      },
+      {
+        "name": "Airport Name\n(GHI)",
+        "image": {
+          "src": "airport3.png",
+          "alt": "Airport 3"
+        },
+        "distance": "XX Miles | XX KM from venue"
+      }
+    ]
+  }
+}
